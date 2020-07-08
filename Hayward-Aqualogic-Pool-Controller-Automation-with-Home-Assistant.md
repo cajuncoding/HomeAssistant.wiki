@@ -26,7 +26,8 @@ And of course then the [HomeAssistant AquaLogic integration instructions](https:
 Once HomeAssistant is configured and running -- no errors in logs, etc. You can validate that a client has connected in the Web UI of the USR-TCP232-304 (see highlighted IP of connected client and data being transmitted):
 <img src="images/Aqualogic - ClientConnected.png" width="400" />
 
-**And Voila! My HA entities appeared and were finally reporting data.  The sensors and switches both immediately started working for me...**
+**And Voila! My HA entities appeared and were finally reporting data. The sensors and switches both immediately started working for me...**
+
 <img src="images/Aqualogic - Lovelace UI Example.png" width="400" />
 
 Thanks for the excellent work [@swilson](https://github.com/swilson), I def. owe you a beer / coffee for going the extra mile and adapting the shared knowledge of the Hayward protocols into a HomeAssistant integration!
