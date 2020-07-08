@@ -1,3 +1,3 @@
 Instructions/Blogs/Notes on automation setup & instructional info:
 
-* Hayward Aqualogic Pool Controller Automation with Home Assistant
+* [Hayward Aqualogic Pool Controller Automation with Home Assistant](https://github.com/cajuncoding/HomeAssistant/wiki/Hayward-Aqualogic-Pool-Controller-Automation-with-Home-Assistant)
