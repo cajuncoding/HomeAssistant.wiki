@@ -14,7 +14,7 @@ After selecting the server mode then the **Local Port Number** field is visible 
 
 The manual states that a port Value of **0 (zero)** means that it will use a random port number, so we need to set a specific port value here where I used 4328 (the reversed characters of 8324; the default port for *TCP Client* Mode):
 
-[[images/Aqualogic - TCP Server Configuration.png|width=400]]
+[[images/Aqualogic - TCP Server Configuration.png|width=250]]
 
 So after assigning a specific port number in the *Local Port Number* with *TCP Server* working mode and then using the **USR-TCP-Test** software I was able to finally connect successfully, and validate the data streaming from the Hayward Pool Controller using my Windows PC as a *TCP Client* to test. The software runs on windows and allows testing of connectivity to help isolate any issues with either the device configuration or with with HomeAssistant configuration.
 
