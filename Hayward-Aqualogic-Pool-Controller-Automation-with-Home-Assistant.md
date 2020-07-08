@@ -14,21 +14,20 @@ After selecting the server mode then the **Local Port Number** field is visible 
 
 The manual states that a port Value of **0 (zero)** means that it will use a random port number, so we need to set a specific port value here where I used 4328 (the reversed characters of 8324; the default port for *TCP Client* Mode):
 
-![TCP Server Configuration](images/TCP Server Configuration - 2020-07-05 23_34_07-USR-TCP232-304.png)
-[[images/TCP Server Configuration - 2020-07-05 23_34_07-USR-TCP232-304.png]]
+[[images/Aqualogic - TCP Server Configuration.png|width=400]]
 
 So after assigning a specific port number in the *Local Port Number* with *TCP Server* working mode and then using the **USR-TCP-Test** software I was able to finally connect successfully, and validate the data streaming from the Hayward Pool Controller using my Windows PC as a *TCP Client* to test. The software runs on windows and allows testing of connectivity to help isolate any issues with either the device configuration or with with HomeAssistant configuration.
 
-![USR-TCP232-Test|690x458](images/2020-07-05 23_28_26-USR-TCP232-Test  RS232 to Ethernet Convert tester.png) 
+[[images/Aqualogic - USR-TCP232-Test.png|width=400]]
 
 And of course then the [HomeAssistant AquaLogic integration instructions](https://www.home-assistant.io/integrations/aqualogic/) made more sense as to what port it needed configured in the configuration.yaml so that HA can successfully connect as a client:
 ![Hass Configuration Yaml - 2020-07-05 23_46_56-Configurator - Home Assistant|487x87](upload://q7rT8g4o7rTuFXNfIg2r7ducgMS.png) 
 
 Once HomeAssistant is configured and running -- no errors in logs, etc. You can validate that a client has connected in the Web UI of the USR-TCP232-304 (see highlighted IP of connected client and data being transmitted):
-![Connected Client Verification|593x500](images/ConnectedClient - 2020-07-05 23_33_28-USR-TCP232-304.png) 
+[[images/Aqualogic - ClientConnected.png|width=400]] 
 
 **And Voila! My HA entities appeared and were finally reporting data.  The sensors and switches both immediately started working for me...**
-![Lovelace UI Example|571x500](images/Lovelace UI - AFF7E8C5-BAAE-47C9-A11C-C6DB0A7CF7F1.png) 
+[[Aqualogic - Lovelace UI Example.png|width=400]]
 
 Thanks for the excellent work [@swilson](https://github.com/swilson), I def. owe you a beer / coffee for going the extra mile and adapting the shared knowledge of the Hayward protocols into a HomeAssistant integration!
 
