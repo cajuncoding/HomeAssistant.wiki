@@ -8,13 +8,14 @@ The [manual for the USR-TCP232-304 is located here...](https://www.usriot.com/do
 
 The screenshot finally helped me understand that there is a **TCP Server** working mode that I had not fully gleaned from the online manual, and that then related fields for *TCP Client* get disabled while another critical field get enabled...
 
-It needs to be set to **TCP Server** mode so that clients like HomeAssistan can connect to it using TCP; which the manual documents as the robust/reliable method of maintaining a connection with minimal risk of data packet loss (vs UDP).
+It needs to be set to **TCP Server** mode so that clients like HomeAssistant can connect to it using TCP; which the manual documents as the robust/reliable method of maintaining a connection with minimal risk of data packet loss (vs UDP).
 
 After selecting the server mode then the **Local Port Number** field is visible and enabled but defaulted to 0 (zero)!
 
 The manual states that a port Value of **0 (zero)** means that it will use a random port number, so we need to set a specific port value here where I used 4328 (the reversed characters of 8324; the default port for *TCP Client* Mode):
 
 ![TCP Server Configuration](images/TCP Server Configuration - 2020-07-05 23_34_07-USR-TCP232-304.png)
+[[images/TCP Server Configuration - 2020-07-05 23_34_07-USR-TCP232-304.png]]
 
 So after assigning a specific port number in the *Local Port Number* with *TCP Server* working mode and then using the **USR-TCP-Test** software I was able to finally connect successfully, and validate the data streaming from the Hayward Pool Controller using my Windows PC as a *TCP Client* to test. The software runs on windows and allows testing of connectivity to help isolate any issues with either the device configuration or with with HomeAssistant configuration.
 
