@@ -17,6 +17,7 @@ The manual states that a port Value of **0 (zero)** means that it will use a ran
 <p align="center">
 <img src="images/Aqualogic - TCP Server Configuration.png" width="400" />
 </p>
+
 So after assigning a specific port number in the *Local Port Number* with *TCP Server* working mode and then using the **USR-TCP-Test** software I was able to finally connect successfully, and validate the data streaming from the Hayward Pool Controller using my Windows PC as a *TCP Client* to test. The software runs on windows and allows testing of connectivity to help isolate any issues with either the device configuration or with with HomeAssistant configuration.
 
 <p align="center">
@@ -24,10 +25,14 @@ So after assigning a specific port number in the *Local Port Number* with *TCP S
 </p>
 
 And of course then the [HomeAssistant AquaLogic integration instructions](https://www.home-assistant.io/integrations/aqualogic/) made more sense as to what port it needed configured in the configuration.yaml so that HA can successfully connect as a client:
-![Hass Configuration Yaml - 2020-07-05 23_46_56-Configurator - Home Assistant|487x87](upload://q7rT8g4o7rTuFXNfIg2r7ducgMS.png) 
+<p align="center">
+<img src="images/Aqualogic - Hass Configuration Yaml.png" width="400" />
+</p>
 
 Once HomeAssistant is configured and running -- no errors in logs, etc. You can validate that a client has connected in the Web UI of the USR-TCP232-304 (see highlighted IP of connected client and data being transmitted):
+<p align="center">
 <img src="images/Aqualogic - ClientConnected.png" width="400" />
+</p>
 
 **Et Voila! My HA entities appeared and were finally reporting data. The sensors and switches both immediately started working for me...**
 
