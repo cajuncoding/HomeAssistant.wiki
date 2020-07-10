@@ -2,6 +2,7 @@ My system is fully configured for external access and everything worked well exc
 
 <img src="images/HassIO Websocket Error - hassio_ingress api.png" width="600" />
 
+
 I was having a similar issue as those in the discussion on the HassIO issue here:
 https://github.com/home-assistant/hassio-addons/issues/1043#issuecomment-656590946
 
