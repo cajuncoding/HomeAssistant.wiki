@@ -1,8 +1,9 @@
+<style>
+  .center { display: block; margin-left: auto; margin-right: auto; width: 50%;}
+</style>
 My system is fully configured for external access and everything worked well except for the HassIO plugins that attempt to establish web socket connections to `/api/hassio_ingress`.... I identified these failures by looking at the debug console of developer tools in my Chrome browser.
 
-<div class="text-align:center">
-<img src="images/HassIO Websocket Error - hassio_ingress api.png" width="600" />
-</div>
+<img class="center" src="images/HassIO Websocket Error - hassio_ingress api.png" width="600" />
 
 I was having a similar issue as those in the discussion on the HassIO issue here:
 https://github.com/home-assistant/hassio-addons/issues/1043#issuecomment-656590946
